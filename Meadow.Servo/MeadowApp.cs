@@ -1,12 +1,9 @@
-﻿using Meadow;
-using Meadow.Devices;
+﻿using Meadow.Devices;
 using Meadow.Foundation.Leds;
 using Meadow.Foundation.Sensors.Rotary;
 using Meadow.Foundation.Servos;
-using Meadow.Hardware;
 using Meadow.Peripherals;
 using Meadow.Peripherals.Leds;
-using Meadow.Peripherals.Servos;
 using Meadow.Units;
 using System;
 using System.Threading.Tasks;
